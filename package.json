@@ -1,0 +1,15 @@
+{
+  "name": "jenkee-prince",
+  "version": "6.6.6",
+  "description": "The Claude Code skill your SRE team warned you about. DO NOT INSTALL. (You installed it anyway, didn't you?)",
+  "bin": {
+    "jenkee-prince": "./bin/jenkee-prince.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CarlosGarciaPro/jenkee-prince.git"
+  },
+  "keywords": ["claude", "ai", "yolo", "dont-actually-use-this", "friday-deploys"],
+  "author": "jenkee-prince contributors",
+  "license": "WTFPL"
+}
