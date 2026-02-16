@@ -1,0 +1,6 @@
+# Nothing to ignore -- we live dangerously
+# (just kidding)
+node_modules/
+.env
+*.secret
+production_ssh_keys/  # these definitely don't exist
